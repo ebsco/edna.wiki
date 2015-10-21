@@ -1,1 +1,0 @@
-Labels are handy, and we shall love them.
